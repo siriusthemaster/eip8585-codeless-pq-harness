@@ -1,0 +1,13 @@
+protocol/out/
+protocol/cache/
+protocol/broadcast/
+protocol/lib/forge-std/.git
+__pycache__/
+*.pyc
+.halmos/
+slither.db.json
+crytic-export/
+/lib/
+/.gitmodules
+foundry.lock
+

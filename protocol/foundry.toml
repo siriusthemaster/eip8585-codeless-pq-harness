@@ -1,0 +1,38 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.28"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+fs_permissions = [
+  { access = "read", path = "./fixtures" },
+  { access = "read", path = "./vendor" },
+  { access = "read-write", path = "./out" },
+]
+gas_limit = "18446744073709551615"
+ffi = false
+isolate = false
+
+[profile.halmos]
+via_ir = false
+src = "halmos-src"
+test = "halmos-test"
+
+[profile.default.fuzz]
+runs = 256
+# First 16 hex digits of harness commit e4a58fa5e6c4b1e157b6085c947e18d25a0173d9
+seed = "0xe4a58fa5e6c4b1e1"
+
+[profile.default.invariant]
+runs = 64
+depth = 16
+fail_on_revert = false
+
+[rpc_endpoints]
+mainnet = "https://ethereum-rpc.publicnode.com"
+hegota = "https://rpc.hegota-devnet-1.ethpandaops.io"
