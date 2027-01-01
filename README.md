@@ -40,8 +40,7 @@ Where a research brief and a source disagree, this harness follows the source.
 - EIP-8585 plain set-delegate uses selector `0xca5eb5e1` and writes `0xef0100`.
   EIP-8586 plain set-delegate uses selector `0x03`, data length 21, and writes
   `0xef0102`.
-- The earlier `0x06` encoder in `siriusthemaster/hegota-8141-stealth-paymaster`
-  carries a payer field. This harness encodes the current EIP-8141 payload.
+- This harness encodes the current EIP-8141 payload.
 - The brief said threshold examples need a public-mempool check. EIP-8141
   structural rule 1 admits only protocol verifiers in `PROOF` frames. A contract
   verifier is outside that rule.
@@ -264,8 +263,6 @@ address. Recovered code length was 0 and the balance was 0.
 - `ethereum/lean-sphincs`, the signer, the EVM verifier, and vector `key0_0`.
 - `siriusthemaster/ecrecover-lockout-harness`, the permit fixture shape and the
   Permit2 runtime bytes.
-- `siriusthemaster/hegota-8141-stealth-paymaster`, the earlier frame-transaction
-  work. Its payload shape is not the encoding used here.
 - Foundry forge-std.
 
 ## What proofs and tests do not cover

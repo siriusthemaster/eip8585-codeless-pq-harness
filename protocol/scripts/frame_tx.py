@@ -6,9 +6,7 @@ Payload:
   frames = [[mode, flags, target, [execution, state], value, data], ...]
   fees = [max_fee, max_priority_fee_per_gas]
 
-This is the encoding in EIP-8141 master as read on 2026-12-30. The earlier
-hegota-8141-stealth-paymaster encoder carried a payer field and a different
-frame shape. That older shape is not used here.
+This is the encoding in EIP-8141 master as read on 2026-12-30.
 
 The encoder never sends a transaction.
 """
